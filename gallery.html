@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<style>
+     body {
+    background-color: cornsilk;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  .navbar,
+  .dropdown-menu {
+    background-color: seagreen !important;
+  }
+  .navbar-brand,
+  .nav-link,
+  .btn {
+    color: white !important;
+    font-size: larger !important;
+    font-style: bold !important;
+  }
+  .dropdown-item {
+    color: darkgoldenrod !important;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  }
+  .navbar-brand {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  }
+  .card-body{
+    font-family: 'Poppins', sans-serif;
+    font-size: smaller;
+    text-align: center;
+   background: linear-gradient(to top, aliceblue, white);
+  }
+  .immage{
+    height: 200px;
+  }
+  .immmage{
+    height: 180px;
+  }
+  .immmmage{
+    height: 220px;
+  }
+  .footter{
+    background-color: seagreen;
+  }
+</style>
+<body>
+     <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">The Care</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html">Gallery</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Product
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="deals.html">Deals</a></li>
+              <li><a class="dropdown-item" href="cleansers.html">Cleansers</a></li>
+              <li><a class="dropdown-item" href="serum.html">Serums</a></li>
+              <li><a class="dropdown-item" href="sunscreen.html">Sunscreen</a></li>
+              <li><a class="dropdown-item" href="moisturizer.html">Moisturizer</a></li>
+            </ul>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="feedback.html">Feedback</a>
+          </li>
+          </div>
+    </div>
+  </nav>
+
+  <div class="container cardd">
+    <div class="h6 text-center text-success fw-bold fst-italic mt-5">DISCOVER OUR GALLERY WITH RESULTS AND REVIEW OF OUR VALUABLE CUSTOMERS!</div>
+    <div class="display-4 text-center text-dark fw-bold mb-4">Our Gallery</div>
+    <div class="row mb-5">
+      <div class="col-md-6 col-lg-4">
+        <div class="card">
+          <img src="imagesss.jpg" class="card-img-top immage" alt="...">
+          <div class="card-body">
+            <h6 class="card-title text-center fw-bold fst-italic">Sarah Khan-</h6>
+            <p class="fst-italic">'Their VitC serum is amazing and gives results within 8 weeks by reducing redness and scars and brighten the skin'.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card">
+          <img src="repair.jpg" class="card-img-top immmage" alt="...">
+          <div class="card-body">
+            <h6 class="card-title text-center fw-bold fst-italic">Saman Khan-</h6>
+            <p class="fst-italic">'I love it! to use their repairing serum that repairs by barrier, hydrated deeply, minimize pores and brighten up the skin within 6 weeks'.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card">
+          <img src="Before-and-After.jpg" class="card-img-top immage" alt="...">
+          <div class="card-body">
+            <h6 class="card-title text-center fw-bold fst-italic">Rijah-</h6>
+            <p class="fst-italic">'Their hydrating moisturizer gives a remarkable result within 5 days by skin feel calm, balanced and softer'.</p> 
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="d-flex justify-content-center">
+    <button id="btn" class="btn btn-success mt-3">Show More</button>
+  </div>
+
+  <div class="container">
+    <footer class=" footter d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+      <div class="col-md-4 d-flex align-items-center"> <a href="/"
+          class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1" aria-label="Bootstrap"> 
+          <svg class="bi" width="30" height="24" aria-hidden="true">
+            <use xlink:href="#bootstrap"></use>
+          </svg> </a> <span class="mb-3 mb-md-0 text-white">© 2026| The Care, Inc</span> </div>
+      <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+        <li class="ms-3"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-brand-instagram text-white"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M4 8a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4l0 -8" /><path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /><path d="M16.5 7.5v.01" /></svg></a></li>
+        <li class="ms-3"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-brand-facebook text-white"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M7 10v4h3v7h4v-7h3l1 -4h-4v-2a1 1 0 0 1 1 -1h3v-4h-3a5 5 0 0 0 -5 5v2h-3" /></svg></a></li>
+      </ul>
+    </footer>
+  </div>
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+   <script src="jquery-3.7.1.js"></script>
+   <script>
+    $(document).ready(function(){
+      $("#btn").click(function(){
+        $(".cardd").append(`<div class="row">
+      <div class="col-md-6 col-lg-4">
+        <div class="card">
+          <img src="55.jpg" class="card-img-top immage" alt="...">
+          <div class="card-body">
+            <h6 class="card-title text-center fw-bold fst-italic">Jamie-</h6>
+            <p class="fst-italic">'Their organic lavender face wash works as magic and gives results by reducing redness and acne and brighten up the skin'.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card">
+          <img src="12.jpg" class="card-img-top immmmage" alt="...">
+          <div class="card-body">
+            <h6 class="card-title text-center fw-bold fst-italic">Mirha-</h6>
+            <p class="fst-italic">'I love it! to use their gentle facial cleanser that soothes, calm the skin and feel softer.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card">
+          <img src="sunscreenn.jpg" class="card-img-top immmage" alt="...">
+          <div class="card-body">
+            <h6 class="card-title text-center fw-bold fst-italic">Daniel-</h6>
+            <p class="fst-italic">'Their SPF 50+ sunscreen gives a remarkable result that defence my skin from sun burn and from sun burn causing skin problems'.</p> 
+          </div>
+        </div>
+      </div>
+    </div>`)
+      })
+    })
+   </script>
+</body>
+</html>

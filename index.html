@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+</head>
+<style>
+  body {
+    background-color: cornsilk;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+
+  .navbar,
+  .dropdown-menu {
+    background-color: seagreen !important;
+  }
+
+  .navbar-brand,
+  .nav-link,
+  .btn {
+    color: white !important;
+    font-size: larger !important;
+    font-style: bold !important;
+  }
+
+  .dropdown-item {
+    color: darkgoldenrod !important;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  }
+  .slider,
+  .slides {
+    height: 550px;
+  }
+
+  .image {
+    height: 260px;
+  }
+
+  .navbar-brand {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  }
+
+  .imagge {
+    height: 350px;
+  }
+
+  .footter {
+    background-color: seagreen;
+  }
+</style>
+
+<body>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">The Care</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html">Gallery</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Product
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="deals.html">Deals</a></li>
+              <li><a class="dropdown-item" href="cleansers.html">Cleansers</a></li>
+              <li><a class="dropdown-item" href="serum.html">Serums</a></li>
+              <li><a class="dropdown-item" href="sunscreen.html">Sunscreen</a></li>
+              <li><a class="dropdown-item" href="moisturizer.html">Moisturizer</a></li>
+            </ul>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="feedback.html">Feedback</a>
+          </li>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <div id="carouselExample" class="carousel slide">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="women-4726513_640.jpg" class="d-block w-100 slider img-fluid" alt="...">
+            </div>
+            <div class="carousel-item">
+              <img src="cosmetics-6051633_640.jpg" class="d-block w-100 slider img-fluid" alt="...">
+            </div>
+            <div class="carousel-item">
+              <img src="skincare-6664573_640.jpg" class="d-block w-100 slider img-fluid" alt="...">
+            </div>
+            <div class="carousel-item">
+              <img src="toner-906142_640.jpg" class="d-block w-100 slider img-fluid" alt="...">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container cardd">
+    <div class="h6 text-center text-success fw-bold mt-5">DISCOVER OUR RANGE OF PRODUCTS</div>
+    <div class="display-4 text-center text-dark fw-bold mb-4">Shop by Category</div>
+    <div class="row mb-5">
+      <div class="col-md-6 col-lg-4">
+        <div class="card">
+          <img src="pexels-karola-g-4202325.jpg" class="card-img-top image" alt="...">
+          <div class="card-body">
+            <h5 class="card-title text-center fw-bold">Face</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card">
+          <img src="skincare-9973091_640.webp" class="card-img-top image" alt="...">
+          <div class="card-body">
+            <h5 class="card-title text-center fw-bold">Serum</h5>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+        <div class="card">
+          <img src="sunscreen-7256345_640.jpg" class="card-img-top image" alt="...">
+          <div class="card-body">
+            <h5 class="card-title text-center fw-bold">Sunscreen</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <footer class=" footter d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+      <div class="col-md-4 d-flex align-items-center"> <a href="/"
+          class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1" aria-label="Bootstrap"> 
+          <svg class="bi" width="30" height="24" aria-hidden="true">
+            <use xlink:href="#bootstrap"></use>
+          </svg> </a> <span class="mb-3 mb-md-0 text-white">© 2026| The Care, Inc</span> </div>
+      <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+        <li class="ms-3"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-brand-instagram text-white"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M4 8a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4l0 -8" /><path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /><path d="M16.5 7.5v.01" /></svg></a></li>
+        <li class="ms-3"><a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-brand-facebook text-white"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M7 10v4h3v7h4v-7h3l1 -4h-4v-2a1 1 0 0 1 1 -1h3v-4h-3a5 5 0 0 0 -5 5v2h-3" /></svg></a></li>
+      </ul>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
